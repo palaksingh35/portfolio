@@ -43,7 +43,7 @@ export const profile: ProfileData = {
     "Future Full-Stack Developer",
   ],
   bio: "I'm Palak, a second-year Computer Science student exploring software development, problem solving and web technologies — constantly learning, building and pushing myself to become a better developer.",
-  github: "https://github.com/palaksingh-35",
+  github: "https://github.com/palaksingh35",
   leetcode: {
     url: "https://leetcode.com/u/palak_singh_12/",
     problemsSolved: "50+",
